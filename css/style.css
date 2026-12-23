@@ -28,7 +28,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
 }
-
+/* Reset default styles for common elements */
 img {
     display: block;
     max-width: 100%;
@@ -188,6 +188,7 @@ a {
     transform: translateY(-2px);
 }
 
+/* Hero Image Styles */
 .hero-image {
     position: relative;
 }
