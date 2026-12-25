@@ -780,6 +780,7 @@ a {
     font-size: 0.82rem;
     font-weight: 700;
     text-transform: uppercase;
+    color: red;
 }
 
 .experience-card h2 {
@@ -1314,4 +1315,36 @@ a {
     .button {
         width: 100%;
     }
+}
+
+/*addtional style*/
+
+#what_learn1{
+    font-family: algerian;
+    color: green;
+    text-align: center;
+
+}
+#what_learn2{
+    font-family: algerian;
+    color: blue;
+    text-align: center;
+
+}
+#skill{
+    color: white;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #60a5fa;
+    padding: 8px;
+    margin: 10;
+}
+
+#skill2{
+    color: white;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #60a5fa;
+    padding: 8px;
+    margin: 10;
 }
