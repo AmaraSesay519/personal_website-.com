@@ -345,6 +345,112 @@ a {
     font-size: 1.1rem;
 }
 
+.legal-section {
+    padding: 72px 0 88px;
+    background:
+        radial-gradient(circle at 15% 10%, rgba(37, 99, 235, 0.10), transparent 22rem),
+        radial-gradient(circle at 85% 85%, rgba(96, 165, 250, 0.12), transparent 24rem),
+        var(--surface);
+}
+
+.legal-content {
+    max-width: 960px;
+}
+
+.legal-document {
+    overflow: hidden;
+    border: 1px solid rgba(37, 99, 235, 0.12);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 24px 60px rgba(37, 99, 235, 0.12);
+}
+
+.legal-document-header {
+    display: flex;
+    align-items: center;
+    min-height: 68px;
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border);
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+}
+
+.legal-updated {
+    margin: 0;
+    color: var(--text);
+}
+
+.legal-updated strong {
+    color: var(--primary-dark);
+}
+
+.legal-articles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    padding: 24px;
+}
+
+.legal-card {
+    position: relative;
+    overflow: hidden;
+    min-height: 190px;
+    padding: 26px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--surface);
+    transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.legal-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary), #60a5fa);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 220ms ease;
+}
+
+.legal-card:hover {
+    transform: translateY(-6px);
+    border-color: #93c5fd;
+    box-shadow: 0 18px 36px rgba(37, 99, 235, 0.12);
+}
+
+.legal-card:hover::before {
+    transform: scaleX(1);
+}
+
+.legal-card h2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 12px;
+    font-size: 1.18rem;
+    line-height: 1.35;
+}
+
+.legal-card p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.legal-number {
+    display: inline-grid;
+    flex: 0 0 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 12px;
+    color: #ffffff;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+}
+
 .about-section {
     padding: 80px 0;
     background: var(--surface);
@@ -402,7 +508,19 @@ a {
 
 .skills-section {
     padding: 80px 0;
-    background: var(--surface);
+    background:
+        radial-gradient(circle at 15% 10%, rgba(37, 99, 235, 0.10), transparent 22rem),
+        radial-gradient(circle at 85% 85%, rgba(96, 165, 250, 0.12), transparent 24rem),
+        var(--surface);
+}
+
+.skills-document {
+    overflow: hidden;
+    border: 1px solid rgba(37, 99, 235, 0.12);
+    border-radius: 24px;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 24px 60px rgba(37, 99, 235, 0.12);
 }
 
 .skills-grid {
@@ -412,15 +530,57 @@ a {
 }
 
 .skill-card {
+    position: relative;
+    overflow: hidden;
     border: 1px solid var(--border);
-    border-radius: var(--radius);
+    border-radius: 16px;
     padding: 28px;
     background: var(--surface);
+    transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.skill-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary), #60a5fa);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 220ms ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: #93c5fd;
+    box-shadow: 0 18px 36px rgba(37, 99, 235, 0.12);
+}
+
+.skill-card:hover::before {
+    transform: scaleX(1);
 }
 
 .skill-card h2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
     margin: 0 0 18px;
     font-size: 1.35rem;
+}
+
+.skill-number {
+    display: inline-grid;
+    flex: 0 0 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 12px;
+    color: #ffffff;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
 }
 
 .skill-list {
@@ -594,7 +754,20 @@ a {
 
 .education-section {
     padding: 80px 0;
-    background: var(--surface);
+    background:
+        radial-gradient(circle at 15% 10%, rgba(37, 99, 235, 0.10), transparent 22rem),
+        radial-gradient(circle at 85% 85%, rgba(96, 165, 250, 0.12), transparent 24rem),
+        var(--surface);
+}
+
+.education-document {
+    max-width: 1120px;
+    overflow: hidden;
+    border: 1px solid rgba(37, 99, 235, 0.12);
+    border-radius: 24px;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 24px 60px rgba(37, 99, 235, 0.12);
 }
 
 .education-layout {
@@ -644,8 +817,16 @@ a {
 
 .timeline-content {
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: 16px;
     padding: 22px;
+    background: var(--surface);
+    transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.timeline-content:hover {
+    transform: translateX(6px);
+    border-color: #93c5fd;
+    box-shadow: 0 18px 36px rgba(37, 99, 235, 0.12);
 }
 
 .timeline-label {
@@ -668,9 +849,17 @@ a {
 
 .learning-card {
     border: 1px solid var(--border);
-    border-radius: var(--radius);
+    border-radius: 16px;
     padding: 28px;
-    background: #f8fafc;
+    background: linear-gradient(145deg, #eff6ff 0%, #ffffff 100%);
+    box-shadow: 0 16px 36px rgba(37, 99, 235, 0.10);
+    transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.learning-card:hover {
+    transform: translateY(-6px);
+    border-color: #93c5fd;
+    box-shadow: 0 20px 42px rgba(37, 99, 235, 0.16);
 }
 
 .learning-card h2 {
@@ -1140,6 +1329,30 @@ a {
         width: min(100% - 32px, 1120px);
     }
 
+    .legal-section {
+        padding: 48px 0 56px;
+    }
+
+    .legal-document {
+        border-radius: 18px;
+    }
+
+    .legal-document-header {
+        min-height: 58px;
+        padding: 14px 18px;
+    }
+
+    .legal-articles {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .legal-card {
+        min-height: 0;
+        padding: 20px;
+    }
+
     .hero {
         padding: 32px 0 56px;
     }
@@ -1184,7 +1397,7 @@ a {
     }
 
     .menu-toggle {
-        display: block;
+        display: none;
     }
 
     .menu-toggle.is-open span:nth-child(1) {
@@ -1200,30 +1413,41 @@ a {
     }
 
     .nav {
-        position: absolute;
-        top: var(--header-height);
-        left: 0;
+        position: static;
         width: 100%;
-        max-height: 0;
-        overflow: hidden;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        border-top: 1px solid transparent;
-        background: var(--surface);
-        transition: max-height 220ms ease;
+        max-height: none;
+        overflow: visible;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 4px 14px;
+        border-top: 1px solid var(--border);
+        padding: 8px 0 2px;
+        background: transparent;
+        transition: none;
     }
 
     .nav.is-open {
-        max-height: 520px;
+        max-height: none;
         border-top-color: var(--border);
-        box-shadow: 0 12px 24px rgba(23, 32, 51, 0.08);
+        box-shadow: none;
     }
 
     .nav-link {
-        padding: 10px 20px;
-        border-bottom: 1px solid var(--border);
-        font-size: 1rem;
+        padding: 4px 0;
+        border-bottom: 0;
+        font-size: 0.88rem;
+    }
+
+    .header {
+        height: auto;
+    }
+
+    .header .container {
+        height: auto;
+        min-height: var(--header-height);
+        flex-wrap: wrap;
+        padding: 8px 0;
     }
 
     .footer .container {
@@ -1258,8 +1482,19 @@ a {
         padding: 48px 0;
     }
 
+    .skills-document,
+    .education-document {
+        border-radius: 18px;
+        padding: 16px;
+    }
+
     .skills-grid {
         grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .skill-card {
+        padding: 20px;
     }
 
     .project-grid {
