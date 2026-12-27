@@ -1311,12 +1311,52 @@ a {
         grid-column: 1 / -1;
     }
 
+    .header {
+        position: relative;
+        z-index: 30;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .menu-toggle.is-open span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle.is-open span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.is-open span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
     .nav {
-        gap: 10px;
+        position: absolute;
+        top: var(--header-height);
+        left: 0;
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        border-top: 1px solid transparent;
+        background: var(--surface);
+        transition: max-height 220ms ease;
+    }
+
+    .nav.is-open {
+        max-height: 520px;
+        border-top-color: var(--border);
+        box-shadow: 0 12px 24px rgba(23, 32, 51, 0.08);
     }
 
     .nav-link {
-        font-size: 0.82rem;
+        padding: 10px 20px;
+        border-bottom: 1px solid var(--border);
+        font-size: 1rem;
     }
 }
 
@@ -1389,65 +1429,6 @@ a {
 
     .overview-card:last-child {
         grid-column: auto;
-    }
-
-    .header {
-        position: relative;
-        z-index: 30;
-    }
-
-    .menu-toggle {
-        display: none;
-    }
-
-    .menu-toggle.is-open span:nth-child(1) {
-        transform: translateY(7px) rotate(45deg);
-    }
-
-    .menu-toggle.is-open span:nth-child(2) {
-        opacity: 0;
-    }
-
-    .menu-toggle.is-open span:nth-child(3) {
-        transform: translateY(-7px) rotate(-45deg);
-    }
-
-    .nav {
-        position: static;
-        width: 100%;
-        max-height: none;
-        overflow: visible;
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: center;
-        gap: 4px 14px;
-        border-top: 1px solid var(--border);
-        padding: 8px 0 2px;
-        background: transparent;
-        transition: none;
-    }
-
-    .nav.is-open {
-        max-height: none;
-        border-top-color: var(--border);
-        box-shadow: none;
-    }
-
-    .nav-link {
-        padding: 4px 0;
-        border-bottom: 0;
-        font-size: 0.88rem;
-    }
-
-    .header {
-        height: auto;
-    }
-
-    .header .container {
-        height: auto;
-        min-height: var(--header-height);
-        flex-wrap: wrap;
-        padding: 8px 0;
     }
 
     .footer .container {
