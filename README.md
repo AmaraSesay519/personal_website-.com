@@ -20,15 +20,18 @@ A responsive ten-page personal website built with HTML, CSS, and JavaScript.
 ```text
 personal-brand-website/
 ├── index.html
-├── about.html
-├── skills.html
-├── projects.html
-├── education.html
-├── experience.html
-├── services.html
-├── blog.html
-├── contact.html
-├── faq.html
+├── pages/
+│   ├── about.html
+│   ├── skills.html
+│   ├── projects.html
+│   ├── education.html
+│   ├── experience.html
+│   ├── services.html
+│   ├── blog.html
+│   ├── contact.html
+│   ├── faq.html
+│   ├── privacePolicy.html
+│   └── terms_of_service.html
 ├── css/
 │   └── style.css
 ├── js/
