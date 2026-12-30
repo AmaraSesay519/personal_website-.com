@@ -1,3 +1,6 @@
+// This script handles the website's navigation, project filters, FAQ, contact
+// form submission, back-to-top button, and reveal-on-scroll animations.
+
 // Find the button that scrolls the visitor back to the top of the page.
 const backToTopButton = document.querySelector(".back-to-top");
 
@@ -232,7 +235,7 @@ if (contactForm) {
         }
 
         // Display a success message after all validation checks pass.
-        // new form for submission code
+        
         // Send the validated message to Web3Forms, which emails it to you.
         const sendButton = contactForm.querySelector('button[type="submit"]');
         sendButton.disabled = true;
