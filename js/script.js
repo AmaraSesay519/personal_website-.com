@@ -232,11 +232,34 @@ if (contactForm) {
         }
 
         // Display a success message after all validation checks pass.
+        // new form for submission code
+        // Send the validated message to Web3Forms, which emails it to you.
+        const sendButton = contactForm.querySelector('button[type="submit"]');
+        sendButton.disabled = true;
         formStatus.className = "form-status success";
-        formStatus.textContent =
-            "Thank you. Your message passed validation. Connect a form service before using this live.";
-        // Clear the form fields after the successful local validation.
-        contactForm.reset();
+        formStatus.textContent = "Sending...";
+
+        fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            body: new FormData(contactForm)
+        })
+            .then(function (response) {
+                return response.json();
+            })
+            .then(function (result) {
+                if (!result.success) {
+                    throw new Error(result.message);
+                }
+                formStatus.textContent = "Thank you. Your message has been sent.";
+                contactForm.reset();
+            })
+            .catch(function () {
+                formStatus.className = "form-status error";
+                formStatus.textContent = "Message not sent. Please try again.";
+            })
+            .finally(function () {
+                sendButton.disabled = false;
+            });
     });
 }
 
